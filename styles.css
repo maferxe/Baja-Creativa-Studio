@@ -1,0 +1,294 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #51464c;
+    background-color: #fffaf7;
+}
+
+header {
+    background-color: white;
+    padding: 18px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 170px;
+}
+
+nav a {
+    color: #df559c;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.inicio {
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background-color: #fff2f7;
+}
+
+.texto-inicio {
+    width: 55%;
+}
+
+.lugar {
+    color: #eea84f;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    color: #df559c;
+    font-size: 46px;
+    line-height: 1.1;
+}
+
+h1 span {
+    color: #eea84f;
+}
+
+.texto-inicio p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.boton, button {
+    display: inline-block;
+    background-color: #df559c;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ilustracion {
+    width: 330px;
+    height: 270px;
+    position: relative;
+}
+
+.circulo {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.circulo-rosa {
+    background-color: #ed82b5;
+    top: 5px;
+    right: 10px;
+}
+
+.circulo-naranja {
+    background-color: #f6bd70;
+    bottom: 0;
+    left: 0;
+}
+
+.tarjeta-idea {
+    background-color: white;
+    border: 4px solid #df559c;
+    border-radius: 15px;
+    width: 220px;
+    padding: 18px;
+    position: absolute;
+    top: 55px;
+    left: 45px;
+    text-align: center;
+    transform: rotate(-4deg);
+}
+
+.tarjeta-idea p {
+    font-size: 20px;
+    margin: 5px;
+}
+
+.tarjeta-idea span {
+    color: #eea84f;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.tarjeta-idea strong {
+    color: #df559c;
+    font-size: 20px;
+}
+
+section:not(.inicio) {
+    padding: 45px 10%;
+}
+
+h2 {
+    color: #df559c;
+    font-size: 30px;
+}
+
+.intro {
+    color: #777;
+}
+
+.servicios {
+    display: flex;
+    gap: 18px;
+}
+
+.servicios article {
+    background-color: white;
+    border: 2px solid #f4c6dc;
+    border-radius: 12px;
+    padding: 20px;
+    flex: 1;
+}
+
+.servicios h3 {
+    color: #df559c;
+}
+
+.servicios p, .nosotras p, .compromisos p {
+    line-height: 1.5;
+}
+
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.trabajo {
+    width: 45%;
+    flex-grow: 1;
+    background-color: white;
+    border: 2px solid #f4c6dc;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.trabajo > img {
+    width: 100%;
+    height: 330px;
+    object-fit: contain;
+    background-color: #fff7f1;
+}
+
+.descripcion-trabajo {
+    padding: 16px 20px;
+}
+
+.descripcion-trabajo h3 {
+    color: #df559c;
+    margin-top: 0;
+}
+
+.descripcion-trabajo p {
+    line-height: 1.5;
+}
+
+.bowo {
+    width: 100%;
+}
+
+.bowo-muestra {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    padding: 12px;
+    background-color: #fff7f1;
+}
+
+.bowo-muestra img {
+    width: 31%;
+    height: 350px;
+    object-fit: contain;
+    background-color: white;
+}
+.nosotras {
+    background-color: #f8bd71;
+    color: #51464c;
+}
+
+.nosotras h2 {
+    color: white;
+}
+
+.valores {
+    font-weight: bold;
+}
+
+.compromisos {
+    display: flex;
+    gap: 20px;
+}
+
+.compromisos p {
+    background-color: white;
+    border-left: 5px solid #f2b35f;
+    padding: 15px;
+    flex: 1;
+}
+
+.contacto {
+    text-align: center;
+    background-color: #fff2f7;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: white;
+    color: #777;
+}
+
+.logo-footer {
+    width: 130px;
+}
+
+@media (max-width: 700px) {
+    header, .inicio, .servicios, .compromisos {
+        flex-direction: column;
+    }
+
+    header {
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 6px;
+        display: inline-block;
+    }
+
+    .texto-inicio {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .ilustracion {
+        max-width: 100%;
+    }
+
+    .trabajo {
+        width: 100%;
+    }
+
+    .bowo-muestra {
+        flex-direction: column;
+    }
+
+    .bowo-muestra img {
+        width: 100%;
+        height: auto;
+    }
+}

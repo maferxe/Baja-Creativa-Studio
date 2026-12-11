@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baja Creativa Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="logo-baja-creativa.png" alt="Logo de Baja Creativa Studio">
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#trabajos">Trabajos</a>
+            <a href="#nosotras">Nosotras</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio" id="inicio">
+            <div class="texto-inicio">
+                <p class="lugar">ESTUDIO CREATIVO · LOS CABOS</p>
+                <h1>Ideas con identidad, <span>diseño que conecta.</span></h1>
+                <p>Ayudamos a pequeños negocios a comunicar sus ideas con diseños claros, creativos y hechos para cada marca.</p>
+                <a class="boton" href="#servicios">Conoce nuestros servicios</a>
+            </div>
+
+            <div class="ilustracion">
+                <div class="circulo circulo-rosa"></div>
+                <div class="circulo circulo-naranja"></div>
+                <div class="tarjeta-idea">
+                    <p>Tu idea</p>
+                    <span>+</span>
+                    <p>nuestra creatividad</p>
+                    <strong>= algo único</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios">
+            <h2>¿Qué podemos crear?</h2>
+            <p class="intro">Diseñamos piezas para que tu negocio se vea y se comunique mejor.</p>
+            <div class="servicios">
+                <article>
+                    <h3>Identidad visual</h3>
+                    <p>Logotipos, colores y tipografías para darle personalidad a tu marca.</p>
+                </article>
+                <article>
+                    <h3>Redes sociales</h3>
+                    <p>Publicaciones y diseños para compartir lo que ofrece tu negocio.</p>
+                </article>
+                <article>
+                    <h3>Diseño editorial</h3>
+                    <p>Folletos, catálogos y otros materiales para presentar tus ideas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="trabajos">
+            <h2>Algunos de nuestros trabajos</h2>
+            <p class="intro">Proyectos de diseño para comunicar ideas, marcas y eventos.</p>
+
+            <div class="galeria">
+                <article class="trabajo">
+                    <img src="images/marcha-lgbt.jpg" alt="Cartel El manto de la libertad para la marcha LGBTQ+ 2025">
+                    <div class="descripcion-trabajo">
+                        <h3>El manto de la libertad</h3>
+                        <p>Cartel promocional para la marcha LGBTQ+ 2025. El recorrido de colores representa la igualdad y el apoyo entre personas.</p>
+                    </div>
+                </article>
+
+                <article class="trabajo">
+                    <img src="images/festival-cine-los-cabos.jpg" alt="Cartel del Festival Internacional de Cine de Los Cabos">
+                    <div class="descripcion-trabajo">
+                        <h3>Festival de Cine Los Cabos</h3>
+                        <p>Cartel para el festival, con una tira de película que reúne paisajes, historias y elementos de Los Cabos.</p>
+                    </div>
+                </article>
+
+                <article class="trabajo">
+                    <img src="images/lunea-cosmetica-natural.jpg" alt="Anuncio de Lunea Cosmética Natural">
+                    <div class="descripcion-trabajo">
+                        <h3>Lunea Cosmética Natural</h3>
+                        <p>Anuncio para redes sociales con una imagen suave y natural para presentar el producto.</p>
+                    </div>
+                </article>
+
+                <article class="trabajo">
+                    <img src="images/cartel-gira-musical.jpg" alt="Cartel promocional de una gira musical">
+                    <div class="descripcion-trabajo">
+                        <h3>Cartel de gira musical</h3>
+                        <p>Diseño promocional con tipografía llamativa, color y fechas de presentación.</p>
+                    </div>
+                </article>
+
+                <article class="trabajo bowo">
+                    <div class="descripcion-trabajo">
+                        <h3>BOWO · Snacks para perros</h3>
+                        <p>Proyecto de marca que incluye su identidad visual, el empaque de los treats y el diseño de una app para explorar productos y hacer pedidos.</p>
+                        <p><strong>Identidad visual · Empaque · Diseño de app</strong></p>
+                    </div>
+                    <div class="bowo-muestra">
+                        <img src="images/bowo-identidad.jpg" alt="Identidad visual de BOWO">
+                        <img src="images/bowo-empaque.jpg" alt="Diseño del empaque de BOWO">
+                        <img src="images/bowo-app.jpg" alt="Pantalla de la app de BOWO">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="nosotras" id="nosotras">
+            <h2>Somos Baja Creativa Studio</h2>
+            <p>Somos dos diseñadoras que disfrutan convertir ideas en imágenes. Escuchamos lo que cada cliente necesita y trabajamos en equipo para crear diseños que tengan sentido para su marca.</p>
+            <p class="valores">Creatividad · Colaboración · Profesionalismo · Innovación</p>
+        </section>
+
+        <section id="compromisos">
+            <h2>Nuestros compromisos</h2>
+            <div class="compromisos">
+                <p><strong>Honestidad:</strong> explicamos con claridad lo que ofrecemos.</p>
+                <p><strong>Respeto:</strong> cuidamos los mensajes y las referencias que usamos.</p>
+                <p><strong>Autoría:</strong> presentamos trabajo propio y damos crédito.</p>
+            </div>
+        </section>
+
+        <section class="contacto" id="contacto">
+            <h2>¿Tienes una idea?</h2>
+            <p>Nos encantaría conocer tu proyecto.</p>
+            <button onclick="enviarCorreo()">Hablemos de tu proyecto</button>
+        </section>
+    </main>
+
+    <footer>
+        <img class="logo-footer" src="logo-baja-creativa.png" alt="Baja Creativa Studio">
+        <p>Diseño con intención, claridad y respeto.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
